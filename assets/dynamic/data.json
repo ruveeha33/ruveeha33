@@ -1,11 +1,11 @@
 {
   "account": "ruveeha33",
-  "updated_at": "2026-11-29 07:35 UTC",
+  "updated_at": "2026-11-29 20:37 UTC",
   "profile": {
     "login": "ruveeha33",
     "followers": 7,
     "following": 3,
-    "public_repos": 20
+    "public_repos": 21
   },
   "repos": [
     {
@@ -187,21 +187,31 @@
       "forks_count": 0,
       "language": null,
       "fork": true
+    },
+    {
+      "full_name": "ruveeha33/VEYRA",
+      "html_url": "https://github.com/ruveeha33/VEYRA",
+      "description": "AI-powered phishing classification and spatial cyber intelligence platform featuring GPU-accelerated DistilBERT, machine learning, digital forensics and interactive evidence analysis.",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "language": "TypeScript",
+      "fork": false
     }
   ],
   "languages": {
-    "Python": 295478,
-    "Shell": 13103,
-    "HTML": 87436,
+    "Python": 479647,
+    "Shell": 17284,
+    "HTML": 87756,
     "PowerShell": 13501,
-    "CSS": 21730,
+    "CSS": 117241,
     "Batchfile": 1852,
     "JavaScript": 27107,
     "Dockerfile": 557,
-    "Makefile": 351
+    "Makefile": 351,
+    "TypeScript": 261545
   },
   "contributions": {
-    "total": 316,
+    "total": 318,
     "daily": [
       {
         "date": "2025-11-30",
@@ -1661,11 +1671,11 @@
       },
       {
         "date": "2026-11-29",
-        "count": 0
+        "count": 2
       }
     ],
     "source": "GitHub GraphQL contributionCalendar",
-    "commits": 97,
+    "commits": 98,
     "pull_requests": 2,
     "issues": 0
   }
