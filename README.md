@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./profile-banner.svg" alt="Ruveeha Ashfaq — Co-Founder and CEO of HR-Presents, Udemy Instructor" width="100%" />
+<img src="./profile-banner.svg" alt="Ruveeha Ashfaq — Engineering Partner at HR-Presents, Udemy Instructor" width="100%" />
 
 # Ruveeha Ashfaq
 
-![Co-Founder & CEO](https://img.shields.io/badge/Co--Founder_%26_CEO-7C3AED?style=for-the-badge&logoColor=white)
+![Engineering Partner](https://img.shields.io/badge/Engineering_Partner-7C3AED?style=for-the-badge&logoColor=white)
 ![Udemy Instructor](https://img.shields.io/badge/Udemy_Instructor-A435F0?style=for-the-badge&logo=udemy&logoColor=white)
 ![HR-Presents](https://img.shields.io/badge/HR--Presents-DB2777?style=for-the-badge&logoColor=white)
 
@@ -132,9 +132,9 @@ Tools used across my projects and labs, alongside topics I’m studying. [Skills
 
 ## Collaboration & teaching
 
-<img src="./founders-panel.svg" width="100%" alt="HR-Presents founders: Ruveeha Ashfaq — Co-Founder &amp; CEO; Haziq Afzal — Co-Founder &amp; CTO" />
+<img src="./founders-panel.svg" width="100%" alt="HR-Presents engineering partners: Ruveeha Ashfaq — Engineering Partner; Haziq Afzal — Engineering Partner" />
 
-**Haziq Afzal — Co-Founder & CTO, HR-Presents · Udemy Instructor**  
+**Haziq Afzal — Engineering Partner, HR-Presents · Udemy Instructor**  
 [GitHub](https://github.com/HaziqBinAfzal) · [LinkedIn](https://www.linkedin.com/in/haziq-afzal/)
 
 ### Our Udemy courses
@@ -172,13 +172,13 @@ Our shared work includes lesson preparation, demonstrations, recording, quizzes,
 
 I build practical software and develop my skills through **study, hands-on labs and collaborative projects**. My work connects Python development, Linux administration, defensive security, cloud/DevOps and automation.
 
-At **[HR-Presents](https://github.com/HR-Presents)**, I work alongside **[Haziq Afzal](https://github.com/HaziqBinAfzal), Co-Founder & CTO**. We share ownership and credit across product planning, implementation, testing, troubleshooting, documentation and technical education.
+At **[HR-Presents](https://github.com/HR-Presents)**, I work alongside **[Haziq Afzal](https://github.com/HaziqBinAfzal), Engineering Partner**. We share ownership and credit across product planning, implementation, testing, troubleshooting, documentation and technical education.
 
 ## Experience
 
 | Role | Since | Work |
 | :--- | :--- | :--- |
-| **Co-Founder & CEO — HR-Presents** | Aug 2026 | Product planning and coordination, hands-on development, testing, troubleshooting and documentation |
+| **Engineering Partner — HR-Presents** | Aug 2026 | Product planning and coordination, hands-on development, testing, troubleshooting and documentation |
 | **Udemy Instructor** | Sep 2026 | Two published technology courses co-created and co-presented with Haziq |
 | **Student Member — Al Nafi International College** | Aug 2025 | Academic training, controlled labs and collaborative technical projects |
 
