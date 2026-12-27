@@ -6,19 +6,19 @@ Reviewed against the live [LinkedIn profile](https://www.linkedin.com/in/ruveeha
 
 ## Professional identity
 
-Co-Founder & CEO of HR-Presents and Udemy Instructor, working across cybersecurity, Linux, Docker, cloud/DevOps, Python, AI and automation. Based in Mandi Bahauddin, Punjab, Pakistan.
+Engineering Partner at HR-Presents and Udemy Instructor, working across cybersecurity, Linux, Docker, cloud/DevOps, Python, AI and automation. Based in Mandi Bahauddin, Punjab, Pakistan.
 
-Ruveeha and [Haziq Afzal, Co-Founder & CTO](https://www.linkedin.com/in/haziq-afzal/), share product ownership and credit across planning, implementation, testing, troubleshooting, documentation and releases.
+Ruveeha and [Haziq Afzal, Engineering Partner](https://www.linkedin.com/in/haziq-afzal/), share product ownership and credit across planning, implementation, testing, troubleshooting, documentation and releases.
 
 ## Experience
 
 | Role | Organization | Dates | Context |
 | :--- | :--- | :--- | :--- |
-| Co-Founder & CEO | HR-Presents | Aug 2026–present | Product planning and coordination with hands-on development, testing, troubleshooting and documentation |
+| Engineering Partner | HR-Presents | Aug 2026–present | Product planning and coordination with hands-on development, testing, troubleshooting and documentation |
 | Udemy Instructor | Udemy / HR-Presents | Sep 2026–present | Co-created and co-presented two published courses with Haziq |
 | Student Member | Al Nafi International College | Aug 2025–present | Academic training, controlled labs and collaborative projects |
 
-Founder work includes joint Sentrix, AegisLog and AquaVigil development, reviewing scoped features, Python-based analysis and reports, and technical learning resources. Student work includes Linux administration, shell scripting, networking, Python automation, Docker, CI/CD concepts, security controls, introductory SCADA security and NIST/ISO/PCI DSS study. This academic work is not represented as an employment deployment.
+Engineering partnership work includes joint Sentrix, AegisLog and AquaVigil development, reviewing scoped features, Python-based analysis and reports, and technical learning resources. Student work includes Linux administration, shell scripting, networking, Python automation, Docker, CI/CD concepts, security controls, introductory SCADA security and NIST/ISO/PCI DSS study. This academic work is not represented as an employment deployment.
 
 ## Education
 
